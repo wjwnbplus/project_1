@@ -2,7 +2,7 @@
 
 using namespace std;
 
-int Main()
+int main()
 {
 	cout<<"hello world"<<endl;
 }
