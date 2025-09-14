@@ -1,4 +1,4 @@
-#include"head.h"
+#include"monster.h"
 
 using namespace std;
 
