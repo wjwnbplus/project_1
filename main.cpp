@@ -1,3 +1,4 @@
+// This is a comment
 #include"Warrior.h"
 
 using namespace std;
